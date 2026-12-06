@@ -440,11 +440,6 @@
     border-color:var(--blue);
     transform:translateY(-2px);
   }
-  .footer-tag{
-    font-size:0.78rem;
-    color:var(--ink-soft);
-  }
-
   /* ---------- SCROLL REVEAL ---------- */
   .reveal{
     opacity:0;
@@ -515,9 +510,9 @@
     <div>
       <div class="about-heading reveal">About Me</div>
       <div class="about-text">
-        <p class="reveal">I'm a computer science student at the University of Idaho (B.S. expected May 2027) who likes writing code outside of class as much as inside it &mdash; usually a React or TypeScript project that started as "let me try something" and turned into a real app. My coursework has taken me through data structures, algorithms, databases, computer systems, machine learning, and compilers.</p>
-        <p class="reveal">I'm currently a web developer intern at MedConnect, helping with a full redesign of the non-profit's website. Outside of that I build full projects front to back: React/TypeScript on the frontend, Express or Go on the backend depending on what a project needs. I also run a self-hosted homelab, and I like the part of development where a feature that looked simple turns out to have an interesting bug underneath it &mdash; and fixing that bug even more.</p>
-        <p class="reveal">Besides schoolwork, I also enjoy all sorts of outdoor activities, hanging out with friends, and getting lost in a good book, movie, or video game.</p>
+        <p class="reveal">I'm a computer science student at the University of Idaho, graduating with a B.S. in May 2027. My coursework has covered data structures, algorithms, databases, computer systems, machine learning, and compilers.</p>
+        <p class="reveal">I'm currently a web developer intern at MedConnect, working on a full redesign of the non-profit's website. Outside of work and school I build full-stack projects, usually with React and TypeScript on the frontend and Go, Python, or Express on the backend. I also run a home server, where my projects are deployed through a platform I built for it.</p>
+        <p class="reveal">When I'm not programming, I'm usually outdoors, hanging out with friends, or caught up in a good book, movie, or video game.</p>
       </div>
       <div class="skills reveal">
         <span class="skill-pill">React</span>
@@ -552,10 +547,69 @@
   <div class="section-inner">
     <div class="work-head reveal">
       <div class="work-heading">Work &amp; Projects</div>
-      <div class="work-sub">A few things I've built recently, mostly for fun and mostly because I wanted to see if I could.</div>
+      <div class="work-sub">A few things I've built recently.</div>
     </div>
 
     <div class="project-grid">
+      <a href="https://github.com/sashasagebd/ops-dashboard" target="_blank" rel="noopener noreferrer" class="project-card reveal">
+        <div class="project-index">PROJECT</div>
+        <div class="project-title">Ops Dashboard</div>
+        <div class="project-desc">A self-hosted monitoring dashboard and deploy platform for my home server. It shows live container and host metrics, and deploys apps straight from GitHub on push, with health-checked zero-downtime switches, one-click rollbacks, per-app Postgres databases with daily backups, automatic crash recovery, and public hostnames through Cloudflare Tunnel.</div>
+        <div class="tag-row">
+          <span class="tag">Go</span>
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Caddy</span>
+          <span class="tag">Cloudflare Tunnel</span>
+          <span class="tag">Tailscale</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/sashasagebd/rag-app" target="_blank" rel="noopener noreferrer" class="project-card reveal">
+        <div class="project-index">PROJECT</div>
+        <div class="project-title">RAG Document Q&amp;A</div>
+        <div class="project-desc">A web app that answers questions only from the PDFs and web pages you give it, citing the page or section each answer comes from. I built an evaluation harness to test chunking, hybrid search, reranking, and prompt changes against known-answer questions; the final setup answered 92% of held-out test questions correctly and never claimed &ldquo;not found&rdquo; when the answer was there.</div>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">pgvector</span>
+          <span class="tag">Claude API</span>
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Docker</span>
+        </div>
+      </a>
+
+      <a href="https://pixel-synth.com" target="_blank" rel="noopener noreferrer" class="project-card reveal">
+        <div class="project-index">PROJECT &middot; LIVE AT PIXEL-SYNTH.COM</div>
+        <div class="project-title">pixel-synth</div>
+        <div class="project-desc">A lightweight browser synth and groovebox with a pixel-art look: subtractive and FM synths, drums and user samples on a step sequencer and piano roll, song arrangement, a mixer with effects, USB MIDI input, live audio recording, and WAV, MP3, and stem export. Built directly on the Web Audio API with AudioWorklets, under a strict bundle-size budget.</div>
+        <div class="tag-row">
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Vite</span>
+          <span class="tag">Web Audio API</span>
+          <span class="tag">Web MIDI</span>
+          <span class="tag">Cloudflare Workers</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/sashasagebd/discordbot" target="_blank" rel="noopener noreferrer" class="project-card reveal">
+        <div class="project-index">PROJECT</div>
+        <div class="project-title">Discord Bot</div>
+        <div class="project-desc">A self-hosted Discord bot that plays music in voice channels and posts live MLS and NBA score updates. Following a team with a slash command gives you that team&rsquo;s role, so goals and final scores ping only the fans of the teams playing.</div>
+        <div class="tag-row">
+          <span class="tag">TypeScript</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">discord.js</span>
+          <span class="tag">Docker</span>
+          <span class="tag">ESPN API</span>
+        </div>
+      </a>
+
       <a href="https://github.com/sashasagebd/meal_budget_planner" target="_blank" rel="noopener noreferrer" class="project-card reveal">
         <div class="project-index">2ND PLACE &middot; 2026 VANDAL VAULT HACKATHON</div>
         <div class="project-title">Budget Meal Planner</div>
@@ -597,31 +651,16 @@
         </div>
       </a>
 
-      <div class="project-card reveal">
-        <div class="project-index">PROJECT</div>
-        <div class="project-title">Personal Homelab</div>
-        <div class="project-desc">A self-hosted homelab running services in isolated Docker containers, with networking, remote access, and automated backups. Hosts video game servers, a Discord bot that plays music and delivers sports updates with selective pinging, and an operations dashboard showing CPU, memory, disk usage, and service uptime at a glance.</div>
-        <div class="tag-row">
-          <span class="tag">Linux (Ubuntu)</span>
-          <span class="tag">Docker</span>
-          <span class="tag">Docker Compose</span>
-          <span class="tag">Tailscale</span>
-          <span class="tag">Go</span>
-          <span class="tag">React</span>
-          <span class="tag">Python</span>
-          <span class="tag">TypeScript</span>
-        </div>
-      </div>
-
       <a href="https://github.com/sashasagebd/pokewordle" target="_blank" rel="noopener noreferrer" class="project-card reveal">
         <div class="project-index">PROJECT</div>
         <div class="project-title">PokeWordle</div>
-        <div class="project-desc">A Pok&eacute;mon-themed multi-mode guessing game, including a Higher/Lower mode that compares live stats between Pok&eacute;mon. Migrated from JS to a fully typed TypeScript codebase.</div>
+        <div class="project-desc">A Pok&eacute;mon guessing game with three modes: Pok&eacute;Wordle (find the mystery Pok&eacute;mon from height, weight, and type clues), Higher or Lower, and Who&rsquo;s That Pok&eacute;mon? silhouettes, with a filter to limit play to chosen generations. Pulls live data from Pok&eacute;API, and was rebuilt from JavaScript into fully typed TypeScript with Tailwind.</div>
         <div class="tag-row">
           <span class="tag">React</span>
           <span class="tag">TypeScript</span>
           <span class="tag">Tailwind CSS</span>
           <span class="tag">React Router</span>
+          <span class="tag">Pok&eacute;API</span>
         </div>
       </a>
     </div>
@@ -703,7 +742,6 @@
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.58c0-1.33-0.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.68H9.34V9h3.42v1.56h0.05c0.48-0.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg>
     </a>
   </div>
-  <div class="footer-tag">always excited to try new things</div>
 </footer>
 
 <script>
